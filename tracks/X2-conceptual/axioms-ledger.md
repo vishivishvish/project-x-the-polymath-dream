@@ -6,4 +6,5 @@ Format per entry: **Axiom** - one-line statement · *first seen:* module · *rea
 
 ---
 
-No entries yet.
+- **Place value.** A symbol's worth depends on where it sits. *First seen: Tier0-Row11 Abacus place value. Reappears in: binary and floating point, positional encodings in transformers, memory addressing.*
+- **One state per meaning.** A good representation gives each value exactly one form; redundant forms add moves and errors. *First seen: Tier0-Row11 Abacus place value. Reappears in: tokenization, database normalization, canonical forms in math.*

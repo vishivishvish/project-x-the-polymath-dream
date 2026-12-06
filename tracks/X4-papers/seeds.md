@@ -5,3 +5,4 @@ Reviewed at the end of every tier (X.6); promoted seeds move into `tracks/X4-pap
 
 | Module | Seed |
 |---|---|
+| Tier0-Row11 Abacus place value | Representation choice sets the cost of computing (2:5 vs 1:4 abacus moves); a possible follow-up angle to Paper #1. |

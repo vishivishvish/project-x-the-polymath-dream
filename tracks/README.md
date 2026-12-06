@@ -9,6 +9,10 @@ The 10-year, all-fields lane of Project X. The module-by-module plan is [`Polyma
 - **No double work:** a Tier 2 row that the Fast Lane already covers in depth counts as done here.
 - **Deep passes move later:** Tiers 3 to 7 keep their survey pass, but their deep passes start after Dec 2028.
 
+## Progress
+
+Current row: **11** (Abacus place value). Slow Spiral questions answered: **1**. Rows 1 to 9 are touch typing practice or math the Fast Lane covers in Q1.
+
 ## Field list
 
 Root node - the disciplines in scope. This list can grow; nothing gets removed from it.

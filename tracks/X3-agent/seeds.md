@@ -5,3 +5,4 @@ Reviewed at the end of every tier (X.6); promoted seeds move into `tracks/X3-age
 
 | Module | Seed |
 |---|---|
+| Tier0-Row11 Abacus place value | Give the agent's state a fixed place-value layout, so the same token always lands in the same slot. |

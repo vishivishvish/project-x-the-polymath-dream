@@ -5,3 +5,4 @@ Reviewed at the end of every tier; the review itself is logged in `tracks/X6-rec
 
 | Module | Seed |
 |---|---|
+| Tier0-Row11 Abacus place value | Prune redundant internal states: if two states mean the same thing, merge them, the way Japan cut the suanpan's spare beads. |
