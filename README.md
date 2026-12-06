@@ -46,6 +46,8 @@ Both halves share one curriculum, one repo, and one running log of ideas.
 
 **The trade-off:** Tiers 3 to 7 move slower for these 2 years. They keep their share of the 15-minute floor, and their deep passes shift later.
 
+**Where it lives:** [`fast-lane/`](fast-lane/README.md) holds the progress bar, the pillar map, and one file per pillar with the notes, Q&A, grades and open gaps.
+
 ## The six tracks
 
 Every curriculum module runs through some or all of these, in order, per run:
@@ -113,6 +115,7 @@ Color-coded by tier, with a frozen header row and autofilter for slicing by year
 ## Repo layout
 
 ```
+fast-lane/                Frontier Research Brain Dream: progress bar, pillar map, one file per pillar
 curriculum/
   00-overview.md        tiers, cadence, mastery bar, loop design
   axioms-ledger.md       the living cross-domain axioms document (X.2 output)
@@ -138,7 +141,6 @@ Real reps, logged as they happen — the ground truth this whole plan is measure
 
 > **Convention:** every Log section in this README (this one included) is kept **reverse-chronological** — newest entry at the top, oldest at the bottom. New entries get added directly under this note, not appended to the end.
 
-- **2026-08-29 — Row 1, Tier 0 · Touch Typing: Home row anchoring (second rep).** Home row drill: `asdf jkl;` x10, without looking down. Bigram drill: `a;lskdjf asdf jkl;` x10 — **10/10 clean, 0 errors** (up from 9/10 on 2026-08-27 — the rep-8 transposition is gone). Free-typing check: full name "vishnu subramanian" + "the quick brown fox" pangram, home-row-anchored. Second data point — error rate trending the right direction after 2 days.
-- **2026-08-27 — Row 1, Tier 0 · Touch Typing: Home row anchoring (first rep).** Home row drill: `asdf jkl;` x10, without looking down. Bigram drill: `a;lskdjf asdf jkl;` x10 — 1 transposition error (`a;lskdfj` on rep 8), 9/10 clean. Free-typing check: own name + "the quick brown fox" pangram, home-row-anchored. First data point for next week's glance-down / error-rate comparison.
+No entries yet.
 
 <!-- readme-grammar-pass: 2026-12-04 -->
