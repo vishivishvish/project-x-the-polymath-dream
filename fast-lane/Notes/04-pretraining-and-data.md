@@ -1,6 +1,6 @@
-# Pillar 4: Pretraining
+# Pillar 4: Pretraining and Data
 
-Data, tokenization, and the next-word game.
+Data, tokenization, synthetic data, and the next-word game.
 
 **Progress: 10%.** Strong intuition on why next-word prediction teaches so much. Still missing: cross-entropy math, tokenization, data pipelines and data quality.
 

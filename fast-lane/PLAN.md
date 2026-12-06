@@ -1,0 +1,70 @@
+# Fast Lane Plan: Dec 2026 to Dec 2028
+
+**Target:** MTS / AI Research Scientist level in 2 years. About 15 hours/week, on top of the Slow Spiral's 15-minute daily floor.
+
+**Every week has 4 parts:**
+
+- **Q&A (X.2):** about 3 sessions with Claude. One question at a time, graded, gaps logged in `Notes/`.
+- **Formal (X.1):** one real course, book or paper for the week's topic.
+- **Build (X.3):** write it from scratch and get it running. Mostly on the Mac with MLX or PyTorch. Kernel and distributed weeks use a rented cloud GPU.
+- **Slow Spiral:** the 15-minute daily floor, plus about 1 in 5 Q&A questions drawn from the current xlsx rows (see [tracks/README.md](../tracks/README.md)).
+
+**Research craft (Pillar 17)** runs every quarter: one short write-up of what I built and found, kept in `Notes/17-research-craft.md`.
+
+## The 17 pillars
+
+| # | Pillar | Quarter | Depth |
+|---|---|---|---|
+| 1 | Math | Q1 | Deep |
+| 2 | Learning basics | Q1 | Deep |
+| 3 | Architecture (Before Transformers, Transformers, Modern architectures) | Q1, Q2 | Deep |
+| 4 | Pretraining and data | Q2 | Deep |
+| 5 | Scaling laws | Q2 | Deep |
+| 6 | GPU programming and kernels | Q3 | Deep |
+| 7 | Distributed training | Q3 | Working knowledge |
+| 8 | Inference engineering | Q3 | Deep |
+| 9 | RL fundamentals | Q4 | Deep |
+| 10 | Post-training | Q4 | Deep |
+| 11 | Reasoning and agents | Q5 | Deep |
+| 12 | Continual learning and memory | Q5 | Deep (my research angle) |
+| 13 | Multimodal and world models | Q7 | Breadth |
+| 14 | Evals | Q6 | Deep |
+| 15 | Interpretability | Q6 | Deep |
+| 16 | Alignment and safety | Q7 | Deep |
+| 17 | Research craft | Every quarter | Deep |
+
+Why these 17: see the [Dec 2026 stress test](Stress%20Tests/stress-test-2026-12.md).
+
+## 8 quarters
+
+| Quarter | Dates | Pillars | Main build |
+|---|---|---|---|
+| **Q1** | Dec 2026 to Feb 2027 | 1, 2, 3 (part 1) | micrograd, an MLP language model, a tiny GPT, all by hand |
+| **Q2** | Mar to May 2027 | 3 (part 2), 4, 5 | Train a small GPT on the Mac (MLX). Run a mini scaling sweep and plot the loss curves. |
+| **Q3** | Jun to Aug 2027 | 6, 7, 8 | Triton kernels (softmax, matmul, FlashAttention) on a rented GPU. FSDP across 2 GPUs. Add a KV cache and speculative decoding to my tiny GPT. |
+| **Q4** | Sep to Nov 2027 | 9, 10 | SFT, DPO and GRPO on a small open model. Start Paper #2 experiments. |
+| **Q5** | Dec 2027 to Feb 2028 | 11, 12 | Build a small RL environment for an agent. A test-time-training experiment that links back to Paper #1. |
+| **Q6** | Mar to May 2028 | 14, 15 | Train a sparse autoencoder on my own small model. Build one new eval. |
+| **Q7** | Jun to Aug 2028 | 16, 13 | Replicate one Anthropic alignment or interpretability result. Draft and submit Paper #2. |
+| **Q8** | Sep to Dec 2028 | Review all | Close the biggest gaps. Portfolio: GitHub, 2 papers, 1 replication. Apply. |
+
+Later quarters get a week-by-week plan when they start, shaped by the grades so far.
+
+## Q1 week by week (Dec 7, 2026 to Feb 28, 2027)
+
+| Week | Starts | Pillar | Topic | Build |
+|---|---|---|---|---|
+| 1 | Dec 7 | 1 Math | Vectors, dot products, matrix multiply, shapes | Matrix multiply from scratch in NumPy |
+| 2 | Dec 14 | 1 Math | Eigenvectors, SVD, projections | Compress an image with SVD |
+| 3 | Dec 21 | 1 Math | Probability: distributions, expectation, Bayes, entropy, KL, cross-entropy | Code entropy, KL and cross-entropy, and check them against PyTorch |
+| 4 | Dec 28 | 1 Math | Calculus: derivatives, chain rule, gradients, Jacobians (light holiday week) | Check one gradient by hand and by finite differences |
+| 5 | Jan 4 | 2 Learning basics | Loss, gradient descent, backprop | Build micrograd |
+| 6 | Jan 11 | 2 Learning basics | Optimizers (SGD, momentum, Adam, AdamW), learning-rate schedules, initialization | Code Adam by hand and compare it with SGD |
+| 7 | Jan 18 | 2 Learning basics | Overfitting, regularization, train/val split, normalization | MLP language model on names (makemore style) |
+| 8 | Jan 25 | 3 Before Transformers | CNNs and ResNets (where residual connections come from) | Small CNN on MNIST, with and without residuals |
+| 9 | Feb 1 | 3 Before Transformers | RNNs, LSTMs, seq2seq and the first attention | Character-level RNN |
+| 10 | Feb 8 | 3 Before Transformers | VAEs, GANs, diffusion basics | Tiny diffusion model on 2D points |
+| 11 | Feb 15 | 3 Transformers | Attention, multi-head, LayerNorm, residual stream, MLP block | Tiny GPT from scratch |
+| 12 | Feb 22 | 17 Research craft | Q1 review quiz and write-up | Q1 write-up in `Notes/17-research-craft.md` |
+
+**Q1 resources:** 3Blue1Brown's Essence of Linear Algebra and Calculus series, *Mathematics for Machine Learning* (Deisenroth, Faisal, Ong), Karpathy's *Neural Networks: Zero to Hero*.

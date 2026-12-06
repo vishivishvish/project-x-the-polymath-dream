@@ -2,6 +2,13 @@
 
 The 10-year, all-fields lane of Project X. The module-by-module plan is [`Polymath_10_Year_Curriculum.xlsx`](Polymath_10_Year_Curriculum.xlsx): 1,000 modules, 100 a year. The 2-year AI lane lives in [`fast-lane/`](../fast-lane/README.md).
 
+## Mixing with the Fast Lane (Dec 2026 to Dec 2028)
+
+- **Daily floor stays:** 15 minutes a day, working through the xlsx rows in order.
+- **Q&A mix:** about 1 in 5 of Claude's Q&A questions or readings come from the current xlsx rows, to keep the wide lane alive and mix things up.
+- **No double work:** a Tier 2 row that the Fast Lane already covers in depth counts as done here.
+- **Deep passes move later:** Tiers 3 to 7 keep their survey pass, but their deep passes start after Dec 2028.
+
 ## Field list
 
 Root node - the disciplines in scope. This list can grow; nothing gets removed from it.
