@@ -1,4 +1,4 @@
-# X.5 — Agent Trading Track
+# X.5 - Agent Trading Track
 
 An experimental testbed, deliberately separate from the production [algo-trading](https://github.com/vishivishvish/algo-trading) repo. The question here is not "does this make money" but "does the agent's learning-driven representation improve its own trading-relevant decisions over time." P&L/XIRR is tracked as one downstream metric among several, understood to take a long time to show real signal given the agent's current minimal representation.
 

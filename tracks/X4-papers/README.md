@@ -1,6 +1,6 @@
-# X.4 — Research Papers Track
+# X.4 - Research Papers Track
 
-Distillation of X.1–X.3 work into papers. Fires periodically, when a cluster of work accumulates into a real contribution — not per module.
+Distillation of X.1-X.3 work into papers. Fires periodically, when a cluster of work accumulates into a real contribution - not per module.
 
 ## Published
 
