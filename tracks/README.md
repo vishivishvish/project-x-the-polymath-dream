@@ -1,4 +1,6 @@
-# Curriculum Overview
+# Slow Spiral: Curriculum Overview
+
+The 10-year, all-fields lane of Project X. The module-by-module plan is [`Polymath_10_Year_Curriculum.xlsx`](Polymath_10_Year_Curriculum.xlsx): 1,000 modules, 100 a year. The 2-year AI lane lives in [`fast-lane/`](../fast-lane/README.md).
 
 ## Field list
 
@@ -40,7 +42,7 @@ Target: intermediate everywhere except Tier 7 (capped at solid-beginner).
 ## The X.1–X.6 loop, per module
 
 1. **X.1 Formal** — always. Rigorous treatment + problem sets.
-2. **X.2 Conceptual** — always. ELI5 + axioms extracted into the [Axioms Ledger](axioms-ledger.md) + the module's **Seedling Log** (below).
+2. **X.2 Conceptual** — always. ELI5 + axioms extracted into the [Axioms Ledger](X2-conceptual/axioms-ledger.md) + the module's **Seedling Log** (below).
 3. **X.3 Agent** — conditional. Fires when the module teaches a transferable learning mechanism (state, update rule, feedback, memory).
 4. **X.4 Paper** — periodic. Fires when a cluster of X.1–X.3 work accumulates into a real contribution.
 5. **X.5 Trading** — conditional. Fires when the module plausibly improves decision-making under uncertainty.
@@ -55,4 +57,4 @@ Every X.2 write-up ends with exactly four one-liners:
 - **X.5 seed:** if this changed how the agent trades, it would be ___.
 - **X.6 seed:** if this changed how the agent learns to learn, it would be ___.
 
-Logged verbatim into [curriculum/seedlings/](seedlings/) under the matching track file. Most seeds are never promoted — that's fine.
+Logged verbatim into the `seeds.md` file inside the matching track folder ([X.3](X3-agent/seeds.md), [X.4](X4-papers/seeds.md), [X.5](X5-trading/seeds.md), [X.6](X6-recursive/seeds.md)). Most seeds are never promoted — that's fine.

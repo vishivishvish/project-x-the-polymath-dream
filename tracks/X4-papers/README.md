@@ -8,4 +8,4 @@ Distillation of X.1–X.3 work into papers. Fires periodically, when a cluster o
 
 ## In progress
 
-None yet. Candidate angles accumulate in [curriculum/seedlings/X4-paper-seeds.md](../../curriculum/seedlings/X4-paper-seeds.md) and get promoted during X.6 reviews.
+None yet. Candidate angles accumulate in [seeds.md](seeds.md) and get promoted during X.6 reviews.
