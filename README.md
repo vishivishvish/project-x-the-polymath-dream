@@ -9,6 +9,43 @@ Both halves share one curriculum, one repo, and one running log of ideas.
 
 [`Polymath_10_Year_Curriculum.xlsx`](Polymath_10_Year_Curriculum.xlsx) is locked in as the 10-year reference plan. 
 
+## The Fast Lane: Frontier Research Brain Dream
+
+**Goal:** reach the level of a Member of Technical Staff (MTS) / AI Research Scientist at a frontier AI lab, such as Anthropic, in **2 years (Dec 2026 to Dec 2028)**.
+
+**Why a separate lane:** the 10-year spiral is wide and slow on purpose. On the 15-minute floor, it gives Tier 2 (Intelligence core) only about 50 hours across 10 years. Research-scientist depth needs roughly 1,500 to 2,000 focused hours. So Tier 2, plus the Tier 0 math it depends on, gets its own fast lane that runs alongside the spiral.
+
+| | Slow Spiral | Fast Lane |
+|---|---|---|
+| **Scope** | All 41 fields, 7 tiers | Tier 2 Intelligence core + Tier 0 math only |
+| **Time** | 15 min/day floor | About 15 hours/week, on top of the floor |
+| **Depth target** | Intermediate (Tier 7 capped at solid-beginner) | Advanced: can do original work |
+| **Length** | 10 years | 2 years |
+
+**The 11 pillars, in order** (each one builds on the one before):
+
+1. **Math:** linear algebra, probability, calculus
+2. **Learning basics:** loss, gradients, backprop, optimizers
+3. **Architecture:** neural nets, then transformers
+4. **Pretraining:** data, tokenization, the next-word game
+5. **Scaling laws:** how loss falls with more compute, data and parameters
+6. **Systems:** GPUs, memory, training across many chips
+7. **Post-training:** fine-tuning, RL basics, RLHF, Constitutional AI, RL for reasoning
+8. **Evals:** measuring what a model can do
+9. **Interpretability:** looking inside a model to see how it works
+10. **Alignment and safety:** making a model do what we want, and checking that it does
+11. **Research craft:** experiments, ablations, writing up. Runs alongside every pillar, not at the end.
+
+**How the X loop runs in the Fast Lane:**
+
+- **X.2 Conceptual:** one-question-at-a-time Q&A, with ELI5 notes, my answers, a grade, and the gaps left open.
+- **X.1 Formal:** one real course or textbook per pillar.
+- **X.3 Agent:** build it by hand on a Mac (a tiny GPT first, then the basics of RLHF).
+- **X.4 Papers:** Paper #2 grows out of the Fast Lane build work.
+- **X.5 and X.6:** seeds only, until the Fast Lane ends.
+
+**The trade-off:** Tiers 3 to 7 move slower for these 2 years. They keep their share of the 15-minute floor, and their deep passes shift later.
+
 ## The six tracks
 
 Every curriculum module runs through some or all of these, in order, per run:
@@ -71,7 +108,7 @@ Color-coded by tier, with a frozen header row and autofilter for slicing by year
 
 ## Cadence
 
-15 minutes/day, non-negotiable floor (keeps the streak, runs the agent, and does spaced review), supplemented by occasional deeper blocks when a new tier opens. See [curriculum/00-overview.md](curriculum/00-overview.md#cadence--mastery-bar) for the mastery-bar definitions (Beginner / Intermediate / Advanced) used to judge progress per field.
+15 minutes/day, non-negotiable floor (keeps the streak, runs the agent, and does spaced review), supplemented by occasional deeper blocks when a new tier opens. On top of this floor, the [Fast Lane](#the-fast-lane-frontier-research-brain-dream) runs at about 15 hours/week from Dec 2026 to Dec 2028. See [curriculum/00-overview.md](curriculum/00-overview.md#cadence--mastery-bar) for the mastery-bar definitions (Beginner / Intermediate / Advanced) used to judge progress per field.
 
 ## Repo layout
 
