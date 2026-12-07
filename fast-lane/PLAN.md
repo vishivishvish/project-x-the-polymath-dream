@@ -11,6 +11,8 @@
 
 **Research craft (Pillar 17)** runs every quarter: one short write-up of what I built and found, kept in `Notes/17-research-craft.md`.
 
+**Gate rule (how to move ahead of schedule):** a week counts as done, and the next week can start early, only when (1) the week's build runs, and (2) the week's Q&A grades average 8/10 or higher. If the average is below 8, do one re-check question on the weak spot first. Q1 can shrink to about 6 weeks this way. Later pillars with heavy builds (kernels, distributed training, RL, papers) take the time they take.
+
 ## The 17 pillars
 
 | # | Pillar | Quarter | Depth |
@@ -40,15 +42,30 @@ Why these 17: see the [Dec 2026 stress test](Stress%20Tests/stress-test-2026-12.
 | Quarter | Dates | Pillars | Main build |
 |---|---|---|---|
 | **Q1** | Dec 2026 to Feb 2027 | 1, 2, 3 (part 1) | micrograd, an MLP language model, a tiny GPT, all by hand |
-| **Q2** | Mar to May 2027 | 3 (part 2), 4, 5 | Train a small GPT on the Mac (MLX). Run a mini scaling sweep and plot the loss curves. |
+| **Q2** | Mar to May 2027 | 3 (part 2), 4, 5 | Train a small GPT on the Mac (MLX). Run a mini scaling sweep and plot the loss curves. Run the Paper #2 experiments on these models. |
 | **Q3** | Jun to Aug 2027 | 6, 7, 8 | Triton kernels (softmax, matmul, FlashAttention) on a rented GPU. FSDP across 2 GPUs. Add a KV cache and speculative decoding to my tiny GPT. |
-| **Q4** | Sep to Nov 2027 | 9, 10 | SFT, DPO and GRPO on a small open model. Start Paper #2 experiments. |
+| **Q4** | Sep to Nov 2027 | 9, 10 | SFT, DPO and GRPO on a small open model. Start Paper #3 experiments. |
 | **Q5** | Dec 2027 to Feb 2028 | 11, 12 | Build a small RL environment for an agent. Run an ML-engineering agent on a few MLE-bench Lite tasks and study where it fails. A test-time-training experiment that links back to Paper #1. |
 | **Q6** | Mar to May 2028 | 14, 15 | Train a sparse autoencoder on my own small model. Build one new eval, reported with proper error bars. |
-| **Q7** | Jun to Aug 2028 | 16, 13 | Replicate one Anthropic alignment or interpretability result. Draft and submit Paper #2. |
-| **Q8** | Sep to Dec 2028 | Review all | Close the biggest gaps. Portfolio: GitHub, 2 papers, 1 replication. Apply. |
+| **Q7** | Jun to Aug 2028 | 16, 13 | Replicate one Anthropic alignment or interpretability result. Draft and submit Paper #3. |
+| **Q8** | Sep to Dec 2028 | Review all | Close the biggest gaps. Portfolio: GitHub, 3 papers of my own, any group-paper coauthorships, 1 replication. Apply. |
 
 Later quarters get a week-by-week plan when they start, shaped by the grades so far.
+
+## Papers track
+
+| Paper | What | When |
+|---|---|---|
+| **#1 (done)** | *Representation Stability in a Minimal Continual Learning Agent*, arXiv [2602.19655](https://arxiv.org/abs/2602.19655), Feb 2026 | Done |
+| **#2** | The follow-up to Paper #1. Working idea: take Paper #1's stability metric (cosine similarity between successive normalized states) from a minimal agent into a real small transformer. Question: when a small model learns new topics one after another, does representation drift, measured layer by layer, predict what it forgets? | Dec 2026 to Feb 2027: scope it and read related work, ending with a 1-page proposal. Mar to May 2027: experiments on the Mac (MLX, models under 1B), alongside the Q2 builds. Jun 2027: write-up, arXiv, and a workshop submission. |
+| **#3** | Built from the Q4 post-training experiments | Experiments in Q4 2027. Draft and submit in Q7 2028. |
+| **Group papers** | Open, collaborative benchmark papers where every accepted contribution earns coauthorship (past examples: BIG-bench, Humanity's Last Exam). | Check for open calls once a month. Contribute where my AI-history and education angle gives an edge. |
+
+**Scholarly rules for every paper:**
+
+- **Self-citation:** cite my own papers only where the new paper builds on them directly. Paper #2 cites Paper #1 as its baseline. Usually 1 to 2 self-citations per paper, never more just to raise counts.
+- **Authorship:** only join an author list with a real, substantial contribution I can stand behind and explain.
+- **AI tools:** disclose how they were used. They are never listed as authors.
 
 ## Q1 week by week (Dec 7, 2026 to Feb 28, 2027)
 
