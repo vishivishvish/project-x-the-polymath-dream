@@ -48,4 +48,35 @@ Linear algebra, probability and calculus: the language for everything else.
 
 **On (c):** each of the 25 cells is one query dotted with one key. Row i, column j means "how much token i looks at token j."
 
-**Gap left open:** norms (L1, L2) and cosine similarity in more depth (xlsx Row 4).
+**Gap left open:** L1 and L2 norms (xlsx Row 4). Cosine similarity is covered in the deep dive below.
+
+---
+
+## Deep dive · Cosine similarity and the dot product (2026-12-07)
+
+**Two formulas for the same number:**
+
+- **Algebra:** a · b = a₁b₁ + a₂b₂ + … + aₙbₙ
+- **Geometry:** a · b = |a| × |b| × cos θ
+  - |a| is the length of a: |a| = √(a₁² + a₂² + … + aₙ²).
+  - θ is the angle between the two arrows.
+  - cos θ is the "agreement dial": +1 means the same way, 0 means a right angle, −1 means opposite.
+
+**Cosine similarity is the geometry formula solved for the dial:**
+
+cos θ = (a · b) / (|a| × |b|)
+
+- **ELI5:** the dot product mixes two things: how long the arrows are, and how much they agree. Dividing by both lengths removes the length part, so only the agreement part is left.
+- **Worked example:** a = [1, 2, 3] and b = [4, 0, −1]. a · b = 1, |a| = √14 ≈ 3.74, |b| = √17 ≈ 4.12. So cos θ = 1 / 15.43 ≈ 0.065, and θ ≈ 86°.
+- **Length doesn't count:** double a to [2, 4, 6]. The dot product doubles to 2, but cosine similarity stays at 0.065.
+
+**The shadow picture:**
+
+- Shine a light straight down onto b. a casts a **shadow** on b of length |a| cos θ.
+- **a · b = |b| × (the length of a's shadow).**
+- Tilt a toward b and the shadow grows, so the dot product grows. Turn a to a right angle and the shadow is gone, so the dot product is 0. Point a backwards and the shadow falls behind the start, so the dot product is negative.
+
+**Where each one shows up in ML:**
+
+- **Cosine similarity:** search, RAG and embedding comparison, where you want meaning, not length.
+- **Raw dot product, divided by √d:** attention, where length is allowed to matter, because the model can learn to make important vectors longer.
