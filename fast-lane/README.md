@@ -6,8 +6,8 @@
 
 ## Progress bar
 
-Started: 2026-12-06. Questions answered: 5. Current week: Q1 Week 1 (vectors, dot products, matrix multiply).
+Started: 2026-12-06. Questions answered: 6. Current week: Q1 Week 1 (vectors, dot products, matrix multiply).
 
-`[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **2.06%** toward Anthropic MTS interview readiness
+`[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **2.18%** toward Anthropic MTS interview readiness
 
-How it's worked out: the average of the 17 pillar percentages in `Notes/`, where a pillar with no note counts as 0%. Right now that's (Pillar 1: 5% + Pillar 3: 20% + Pillar 4: 10% + Pillar 5: 0%) / 17 = 2.06%.
+How it's worked out: the average of the 17 pillar percentages in `Notes/`, where a pillar with no note counts as 0%. Right now that's (Pillar 1: 7% + Pillar 3: 20% + Pillar 4: 10% + Pillar 5: 0%) / 17 = 2.18%.

@@ -2,7 +2,7 @@
 
 Linear algebra, probability and calculus: the language for everything else.
 
-**Progress: 5%.** Week 1 has started (vectors, dot products, matrix multiply). Dot products and shape rules are solid. Still to come: norms and cosine similarity, eigenvectors and SVD, probability, calculus.
+**Progress: 7%.** Week 1 is in progress (vectors, dot products, matrix multiply). Dot products, shape rules and cosine similarity are solid. Still to come: L1 and L2 norms, eigenvectors and SVD, probability, calculus.
 
 ---
 
@@ -80,3 +80,35 @@ cos θ = (a · b) / (|a| × |b|)
 
 - **Cosine similarity:** search, RAG and embedding comparison, where you want meaning, not length.
 - **Raw dot product, divided by √d:** attention, where length is allowed to matter, because the model can learn to make important vectors longer.
+
+---
+
+## Q7 · When the dot product and cosine similarity disagree (2026-12-08)
+
+**History note:**
+
+- In the 1840s, Hamilton found a commutative "scalar product" hidden inside the multiplication of quaternion vector parts. That's the ancestor of the dot product ([arXiv 2003.10728](https://arxiv.org/pdf/2003.10728)).
+- In 1878, Clifford split the quaternion product into two separate vector products ([McGill history of vectors](https://math.mcgill.ca/labute/courses/133f03/VectorHistory.html)). Around 1880, Gibbs and Heaviside pulled 3D vector calculus out of quaternions, and the dot became its own operation ([arXiv 2003.10728](https://arxiv.org/pdf/2003.10728)).
+- Heaviside defended Gibbs's vectors against the quaternionists, and the fight even played out in *Nature* ([arXiv 2010.09679](https://ar5iv.labs.arxiv.org/html/2010.09679)).
+- In 1975, Salton, Wong and Yang compared documents by the inner product or by the angle between their vectors, the root of cosine-similarity search ([Salton et al. 1975, CACM](https://www.cs.umd.edu/class/fall2009/cmsc828r/PAPERS/VSM_salton-2.pdf)).
+- A myth: the often-cited 1975 overview "A Vector Space Model for Information Retrieval" does not exist; citations to it mix up two other 1975 articles ([ProQuest](https://www.proquest.com/docview/220454097)).
+
+**Question:** q = [1, 1], A = [3, 3], B = [0, 10]. (a) Dot products, and which ranks higher? (b) Cosine similarities, and which ranks higher? (c) Why do they disagree, and which document is closer in meaning? (d) Bonus: when would you want the dot product's ranking?
+
+**My answer:** Doc B ranks higher on the dot product (10) because it has one large number. Doc A ranks higher on cosine similarity, because cosine divides the dot product by both lengths. That's why they disagree. Cosine similarity is the true test of direction, whatever the lengths, and q and A point in exactly the same direction.
+
+**Grade: 8/10.** The reasoning is exactly right. Points lost: not all the numbers were worked out, and the bonus was skipped.
+
+**The full numbers:**
+
+- **Dot products:** q · A = 1×3 + 1×3 = **6**. q · B = 1×0 + 1×10 = **10**. B wins.
+- **Lengths:** |q| = √2 ≈ 1.41, |A| = √18 ≈ 4.24, |B| = 10.
+- **Cosine similarities:** q with A = 6 / (1.41 × 4.24) = 6 / 6 = **1.0**, the same direction exactly. q with B = 10 / (1.41 × 10) ≈ **0.71**, an angle of 45°. A wins.
+
+**Bonus, explained (when length should count):**
+
+- Sometimes length carries real meaning. In recommender systems, an item's vector often grows longer when it's more popular or more confidently rated. Ranking by dot product then favours items that fit the query *and* are strong overall.
+- Attention uses the dot product (divided by √d) for the same reason: the model can learn to make important vectors longer so they win more attention.
+- **Rule of thumb:** use cosine when you only care about meaning. Use the dot product when "how much" matters as well as "which way".
+
+**Gap left open:** L1 and L2 norms (xlsx Row 4).
