@@ -2,7 +2,7 @@
 
 Linear algebra, probability and calculus: the language for everything else.
 
-**Progress: 7%.** Week 1 is in progress (vectors, dot products, matrix multiply). Dot products, shape rules and cosine similarity are solid. Still to come: L1 and L2 norms, eigenvectors and SVD, probability, calculus.
+**Progress: 9%.** Week 1 Q&A is done (vectors, dot products, matrix multiply); the reading and build are left. Dot products, cosine similarity, matrix multiply and shape rules are solid. Weak spot: seeing matrices as actions (transformations). Still to come: L1 and L2 norms, eigenvectors and SVD, probability, calculus.
 
 ---
 
@@ -112,3 +112,43 @@ cos θ = (a · b) / (|a| × |b|)
 - **Rule of thumb:** use cosine when you only care about meaning. Use the dot product when "how much" matters as well as "which way".
 
 **Gap left open:** L1 and L2 norms (xlsx Row 4).
+
+---
+
+## Q8 · Order and shapes in matrix multiply (2026-12-08)
+
+**History note:**
+
+- Binet is recognized as the first to derive the rule for multiplying matrices, in 1812, at the same time as Cauchy ([Knill, Harvard](https://people.math.harvard.edu/~knill/history/matrix/)). Both read proofs of the multiplication theorem at the same meeting of the Institut de France ([MacTutor, St Andrews](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/)).
+- Eisenstein, in his 1844 paper, was the first to think of linear substitutions as forming an algebra ([MacTutor, St Andrews](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants.html)).
+- Cayley's 1858 *Memoir on the Theory of Matrices* defined multiplication as "composition" and noted that matrices "are not in general convertible", meaning AB and BA usually differ ([Cayley 1858, CORE](https://core.ac.uk/download/14513002.pdf)).
+
+**ELI5 notes:**
+
+- Each output cell is one dot product: row i of A with column j of B.
+- Shape rule: (m × n)(n × p) gives (m × p). The inside numbers must match.
+- A matrix is an action on arrows. **AB means "do B first, then A"**, like socks then shoes. So usually AB ≠ BA.
+
+**Question:** A = [[1, 2], [0, 1]], B = [[0, 1], [1, 0]]. (a) Work out AB and BA. (b) B swaps x and y, A shears (slides x by twice y). Why does "swap, then shear" differ from "shear, then swap"? (c) X is 32 × 768, W is 768 × 3072. Shape of XW? Can you compute WX?
+
+**My answer:**
+
+- (a) AB = [[2, 1], [1, 0]]. For example, the 2 is 1×0 + 2×1: row 1 of A with column 1 of B, and the same for each row-column pair. BA = [[0, 1], [1, 2]]. They're clearly not the same.
+- (b) I didn't fully understand the question. I got that B swaps the x and y, but not the effect of A or the final answer.
+- (c) XW is 32 × 3072. WX can't be computed, because the inside sizes don't match, and they must match to multiply.
+
+**Grade: 7/10.** (a) and (c) are exactly right. (b) was the "matrix as an action" part, and it was missed.
+
+**(b), explained with one arrow:**
+
+- Start with the arrow v = [1, 0]: one step right, zero up.
+- **Shear (A)** turns [x, y] into [x + 2y, y]. It slides an arrow sideways by twice its height. A flat arrow (height 0) doesn't move.
+- **Swap (B)** turns [x, y] into [y, x].
+- **Swap, then shear (that's AB):** swap makes [1, 0] into [0, 1], so now it's standing up. Shear then slides it: [0 + 2×1, 1] = **[2, 1]**.
+- **Shear, then swap (that's BA):** shear finds a flat arrow, so [1, 0] stays [1, 0]. Swap then makes it **[0, 1]**.
+- **Different endings: [2, 1] versus [0, 1].** These are exactly the first columns of AB and BA from part (a).
+- **The idea:** the shear only grabs arrows that have height. Swap first and you *give* the arrow height for the shear to grab. Shear first and there's nothing to grab. That's why order matters.
+
+**On (c):** in a transformer, X (tokens × features) always goes on the left. Each token's row gets dotted with each column of W, giving 3,072 new features per token.
+
+**Gap left open:** seeing matrices as transformations of space (3Blue1Brown chapters 3 and 4 cover this).
