@@ -11,7 +11,7 @@ The 10-year, all-fields lane of Project X. The module-by-module plan is [`Polyma
 
 ## Progress
 
-Current row: **12** (Abacus single-digit addition, page 1 of 2 done). Slow Spiral questions answered: **2**. Rows 1 to 9 are touch typing practice or math the Fast Lane covers in Q1.
+Current row: **12** (Abacus single-digit addition, page 1 of 2 done). Slow Spiral questions answered: **2**. Rows 1 to 9 are touch typing practice or math the Fast Lane covers in Q1. Row 3 (vectors) is in progress through Fast Lane Week 1.
 
 ## Field list
 

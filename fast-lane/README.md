@@ -6,4 +6,4 @@
 
 ## Progress bar
 
-Started: 2026-12-06. Questions answered: 4. Overall: **about 5%**.
+Started: 2026-12-06. Questions answered: 5. Overall: **about 5%**. Current week: Q1 Week 1 (vectors, dot products, matrix multiply).

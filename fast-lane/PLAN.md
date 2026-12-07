@@ -64,7 +64,7 @@ Later quarters get a week-by-week plan when they start, shaped by the grades so 
 | 8 | Jan 25 | 3 Before Transformers | CNNs and ResNets (where residual connections come from) | Small CNN on MNIST, with and without residuals |
 | 9 | Feb 1 | 3 Before Transformers | RNNs, LSTMs, seq2seq and the first attention | Character-level RNN |
 | 10 | Feb 8 | 3 Before Transformers | VAEs, GANs, diffusion basics | Tiny diffusion model on 2D points |
-| 11 | Feb 15 | 3 Transformers | Attention, multi-head, LayerNorm, residual stream, MLP block | Tiny GPT from scratch |
+| 11 | Feb 15 | 3 Transformers | Attention (Q, K, V), multi-head, LayerNorm, residual stream, MLP block, with a step-by-step visual walkthrough of everything inside a transformer | Tiny GPT from scratch |
 | 12 | Feb 22 | 17 Research craft | Q1 review quiz and write-up | Q1 write-up in `Notes/17-research-craft.md` |
 
 **Q1 resources:** 3Blue1Brown's Essence of Linear Algebra and Calculus series, *Mathematics for Machine Learning* (Deisenroth, Faisal, Ong), Karpathy's *Neural Networks: Zero to Hero*.
