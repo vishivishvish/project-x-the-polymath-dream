@@ -16,7 +16,7 @@
 | # | Pillar | Quarter | Depth |
 |---|---|---|---|
 | 1 | Math | Q1 | Deep |
-| 2 | Learning basics | Q1 | Deep |
+| 2 | Learning basics and statistical learning | Q1 | Deep |
 | 3 | Architecture (Before Transformers, Transformers, Modern architectures) | Q1, Q2 | Deep |
 | 4 | Pretraining and data | Q2 | Deep |
 | 5 | Scaling laws | Q2 | Deep |
@@ -25,7 +25,7 @@
 | 8 | Inference engineering | Q3 | Deep |
 | 9 | RL fundamentals | Q4 | Deep |
 | 10 | Post-training | Q4 | Deep |
-| 11 | Reasoning and agents | Q5 | Deep |
+| 11 | Reasoning and agents (including ML-engineering agents) | Q5 | Deep |
 | 12 | Continual learning and memory | Q5 | Deep (my research angle) |
 | 13 | Multimodal and world models | Q7 | Breadth |
 | 14 | Evals | Q6 | Deep |
@@ -43,8 +43,8 @@ Why these 17: see the [Dec 2026 stress test](Stress%20Tests/stress-test-2026-12.
 | **Q2** | Mar to May 2027 | 3 (part 2), 4, 5 | Train a small GPT on the Mac (MLX). Run a mini scaling sweep and plot the loss curves. |
 | **Q3** | Jun to Aug 2027 | 6, 7, 8 | Triton kernels (softmax, matmul, FlashAttention) on a rented GPU. FSDP across 2 GPUs. Add a KV cache and speculative decoding to my tiny GPT. |
 | **Q4** | Sep to Nov 2027 | 9, 10 | SFT, DPO and GRPO on a small open model. Start Paper #2 experiments. |
-| **Q5** | Dec 2027 to Feb 2028 | 11, 12 | Build a small RL environment for an agent. A test-time-training experiment that links back to Paper #1. |
-| **Q6** | Mar to May 2028 | 14, 15 | Train a sparse autoencoder on my own small model. Build one new eval. |
+| **Q5** | Dec 2027 to Feb 2028 | 11, 12 | Build a small RL environment for an agent. Run an ML-engineering agent on a few MLE-bench Lite tasks and study where it fails. A test-time-training experiment that links back to Paper #1. |
+| **Q6** | Mar to May 2028 | 14, 15 | Train a sparse autoencoder on my own small model. Build one new eval, reported with proper error bars. |
 | **Q7** | Jun to Aug 2028 | 16, 13 | Replicate one Anthropic alignment or interpretability result. Draft and submit Paper #2. |
 | **Q8** | Sep to Dec 2028 | Review all | Close the biggest gaps. Portfolio: GitHub, 2 papers, 1 replication. Apply. |
 
@@ -60,7 +60,7 @@ Later quarters get a week-by-week plan when they start, shaped by the grades so 
 | 4 | Dec 28 | 1 Math | Calculus: derivatives, chain rule, gradients, Jacobians (light holiday week) | Check one gradient by hand and by finite differences |
 | 5 | Jan 4 | 2 Learning basics | Loss, gradient descent, backprop | Build micrograd |
 | 6 | Jan 11 | 2 Learning basics | Optimizers (SGD, momentum, Adam, AdamW), learning-rate schedules, initialization | Code Adam by hand and compare it with SGD |
-| 7 | Jan 18 | 2 Learning basics | Overfitting, regularization, train/val split, normalization | MLP language model on names (makemore style) |
+| 7 | Jan 18 | 2 Learning basics | Overfitting, regularization, bias-variance, double descent, train/val split, normalization | MLP language model on names (makemore style) |
 | 8 | Jan 25 | 3 Before Transformers | CNNs and ResNets (where residual connections come from) | Small CNN on MNIST, with and without residuals |
 | 9 | Feb 1 | 3 Before Transformers | RNNs, LSTMs, seq2seq and the first attention | Character-level RNN |
 | 10 | Feb 8 | 3 Before Transformers | VAEs, GANs, diffusion basics | Tiny diffusion model on 2D points |
