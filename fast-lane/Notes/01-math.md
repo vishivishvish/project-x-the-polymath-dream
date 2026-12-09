@@ -152,3 +152,21 @@ cos θ = (a · b) / (|a| × |b|)
 **On (c):** in a transformer, X (tokens × features) always goes on the left. Each token's row gets dotted with each column of W, giving 3,072 new features per token.
 
 **Gap left open:** seeing matrices as transformations of space (3Blue1Brown chapters 3 and 4 cover this).
+
+---
+
+## Q9 · What matrix multiply costs (2026-12-09)
+
+**The idea:**
+
+- The three-loop method picks one cell (i, j) of the answer, walks k along the shared size, multiplies the pairs, and adds them up. That's one dot product per cell.
+- So the cost is easy to count: one multiply for every (i, j, k) combination.
+- In attention, Q·Kᵀ compares every token with every other token. So its cost grows with the number of tokens *times itself*. This is the root of why long context is expensive.
+
+**History:** for 2×2 matrices, the school method needs 8 multiplications; Strassen (1969) found a way with 7. In 2022, DeepMind's AlphaTensor (Nature, built on AlphaZero) used reinforcement learning to search for new methods. It rediscovered Strassen's trick and then beat the human records for some sizes: a 4×5 times 5×5 multiply takes 100 multiplications at school, 80 with the best human method, and 76 with AlphaTensor's. Sources: [DeepMind blog](https://deepmind.google/discover/blog/discovering-novel-algorithms-with-alphatensor/), [Nature paper (open access)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9534758).
+
+**Question:** (a) With the three-loop method, how many multiplications does an n × m matrix times an m × p matrix take? (b) In attention, Q and K are each T × d (T tokens, d features). How many multiplications does Q·Kᵀ take? (c) If the context doubles from T to 2T tokens, what happens to that cost, and why does it matter for long-context models?
+
+**Hint:** count the cells in the answer, then count the multiplies inside one cell.
+
+**My answer:** *Pending.*
