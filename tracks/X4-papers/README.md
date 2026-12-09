@@ -8,4 +8,4 @@ Distillation of X.1-X.3 work into papers. Fires periodically, when a cluster of 
 
 ## In progress
 
-None yet. Candidate angles accumulate in [seeds.md](seeds.md) and get promoted during X.6 reviews.
+Paper #2 and later papers are tracked in the [Papers track](../../fast-lane/PLAN.md#papers-track) of the Fast Lane plan. Candidate angles accumulate in the [Seedling Log](../seeds.md) and get promoted during X.6 reviews.

@@ -57,7 +57,7 @@ Target: intermediate everywhere except Tier 7 (capped at solid-beginner).
 3. **X.3 Agent** - conditional. Fires when the module teaches a transferable learning mechanism (state, update rule, feedback, memory).
 4. **X.4 Paper** - periodic. Fires when a cluster of X.1-X.3 work accumulates into a real contribution.
 5. **X.5 Trading** - conditional. Fires when the module plausibly improves decision-making under uncertainty.
-6. **X.6 Recursive review** - periodic, end of each tier. Scans all four seedling logs, decides which seeds are worth promoting into real X.3 code, X.5 experiments, or X.4 paper threads; feeds the answer back into the agent's own learning code.
+6. **X.6 Recursive review** - periodic, end of each tier. Scans the Seedling Log, decides which seeds are worth promoting into real X.3 code, X.5 experiments, or X.4 paper threads; feeds the answer back into the agent's own learning code.
 
 ## Seedling Log (per module, mandatory, kept tight)
 
@@ -68,4 +68,4 @@ Every X.2 write-up ends with exactly four one-liners:
 - **X.5 seed:** if this changed how the agent trades, it would be ___.
 - **X.6 seed:** if this changed how the agent learns to learn, it would be ___.
 
-Logged verbatim into the `seeds.md` file inside the matching track folder ([X.3](X3-agent/seeds.md), [X.4](X4-papers/seeds.md), [X.5](X5-trading/seeds.md), [X.6](X6-recursive/seeds.md)). Most seeds are never promoted - that's fine.
+Logged verbatim as one row in the [Seedling Log](seeds.md), with one column per track. Most seeds are never promoted - that's fine.
