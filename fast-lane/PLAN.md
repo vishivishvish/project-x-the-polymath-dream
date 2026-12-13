@@ -72,7 +72,7 @@ Later quarters get a week-by-week plan when they start, shaped by the grades so 
 | Week | Starts | Pillar | Topic | Build |
 |---|---|---|---|---|
 | 1 | Dec 7 | 1 Math | Vectors, dot products, matrix multiply, shapes | Matrix multiply from scratch in NumPy |
-| 2 | Dec 14 | 1 Math | Eigenvectors, SVD, projections | Compress an image with SVD |
+| 2 | Dec 14 | 1 Math | Eigenvectors, SVD, projections | First finish the Week 1 matrix multiply build (carried over). Then compress an image with SVD |
 | 3 | Dec 21 | 1 Math | Probability: distributions, expectation, Bayes, entropy, KL, cross-entropy | Code entropy, KL and cross-entropy, and check them against PyTorch |
 | 4 | Dec 28 | 1 Math | Calculus: derivatives, chain rule, gradients, Jacobians (light holiday week) | Check one gradient by hand and by finite differences |
 | 5 | Jan 4 | 2 Learning basics | Loss, gradient descent, backprop | Build micrograd |

@@ -6,7 +6,7 @@
 
 ## Progress bar
 
-Started: 2026-12-06. Questions answered: 7. Current week: Q1 Week 1 (vectors, dot products, matrix multiply): Q&A done, reading and build left.
+Started: 2026-12-06. Questions answered: 7. Current week: Q1 Week 2 (eigenvectors, SVD, projections). The Week 1 reading and build carry over into this week.
 
 `[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **2.29%** toward Anthropic MTS interview readiness
 

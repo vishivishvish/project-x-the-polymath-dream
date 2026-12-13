@@ -170,3 +170,36 @@ cos θ = (a · b) / (|a| × |b|)
 **Hint:** count the cells in the answer, then count the multiplies inside one cell.
 
 **My answer:** *Pending.*
+
+---
+
+## Week 2 · Eigenvectors, SVD, projections (2026-12-13)
+
+**Status of Week 1:** Q&A done (Q6 to Q8 graded 8, 8, 7, so an average of 7.67). The reading and the matrix multiply build did not happen, so they carry over. Q9 is still open.
+
+**ELI5 notes:**
+
+- **A matrix is an action** that moves arrows. Most arrows get turned to point a new way.
+- **An eigenvector is a special arrow that doesn't turn.** The action only stretches or squishes it along its own line.
+- **The eigenvalue is the stretch amount.** 2 means twice as long. 0.5 means half. −1 means flipped backwards.
+- **SVD** says any matrix is three simple steps: turn, stretch along the axes, turn again. Keep only the biggest stretches and you get a small copy that is almost as good. That is how SVD compresses an image.
+
+**History:**
+
+- Hilbert used the words *Eigenfunktion* and *Eigenwert* in his first paper on integral equations in 1904, maybe following Helmholtz's *Eigentöne*. Earlier, Sylvester (1883) called them "latent roots", and Cauchy (1840) gave us "characteristic equation" ([MacTutor, St Andrews](https://mathshistory.st-andrews.ac.uk/Miller/mathword/e/)).
+- The SVD was first published by Beltrami in 1873. Jordan found it on his own a year later, in 1874 ([Stewart 1993, SIAM Review](https://jontalle.web.engr.illinois.edu/uploads/493/Stewart-SVD-History.93.pdf)).
+- Eckart and Young (1936) rediscovered the "keep the biggest stretches" result. It is often called the Eckart-Young theorem, but Schmidt proved it first, in 1907 ([Stewart 1993, SIAM Review](https://jontalle.web.engr.illinois.edu/uploads/493/Stewart-SVD-History.93.pdf)).
+
+**Resources:** 3Blue1Brown's *Essence of Linear Algebra* chapters 3 and 4 (matrices as actions, the Week 1 weak spot) and chapter 14 (eigenvectors). *Mathematics for Machine Learning* chapter 4 (matrix decompositions).
+
+---
+
+## Q10 · Arrows that don't turn (2026-12-13)
+
+**Why this question:** Week 1 averaged 7.67, just under the gate's 8. The weak spot was seeing a matrix as an action. Eigenvectors are that same idea, so this one question is both the re-check and the Week 2 opener.
+
+**Question:** (a) S = [[2, 0], [0, 1]] stretches arrows sideways by 2. Which arrows keep pointing the same way, and how much does each one get stretched? (b) The shear A = [[1, 2], [0, 1]] from Q8 slides an arrow sideways by twice its height. Which arrows does it leave on their own line? (c) In one sentence: why is it useful to know a matrix's eigenvectors?
+
+**Hint:** try the flat arrow [1, 0] and the standing arrow [0, 1] first. In Q8, which arrow did the shear leave alone?
+
+**My answer:** *Pending.*
