@@ -177,6 +177,8 @@ cos θ = (a · b) / (|a| × |b|)
 
 **Status of Week 1:** Q&A done (Q6 to Q8 graded 8, 8, 7, so an average of 7.67). The reading and the matrix multiply build did not happen, so they carry over. Q9 is still open.
 
+**Update (2026-12-14):** the plan moved one week later. Week 1 now runs Dec 7 to Dec 20, and Week 2 starts Dec 21. Q10 below stays as the Week 1 gate re-check and the Week 2 opener.
+
 **ELI5 notes:**
 
 - **A matrix is an action** that moves arrows. Most arrows get turned to point a new way.

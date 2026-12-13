@@ -52,6 +52,8 @@ Why these 17: see the [Dec 2026 stress test](Stress%20Tests/stress-test-2026-12.
 
 Later quarters get a week-by-week plan when they start, shaped by the grades so far.
 
+**Timeline change (2026-12-14):** the whole plan moved one week later, because Week 1 ran long. Each quarter now starts and ends one week later than the dates above show, and the finish line moves from early to mid Dec 2028.
+
 ## Papers track
 
 | Paper | What | When |
@@ -67,21 +69,21 @@ Later quarters get a week-by-week plan when they start, shaped by the grades so 
 - **Authorship:** only join an author list with a real, substantial contribution I can stand behind and explain.
 - **AI tools:** disclose how they were used. They are never listed as authors.
 
-## Q1 week by week (Dec 7, 2026 to Feb 28, 2027)
+## Q1 week by week (Dec 7, 2026 to Mar 7, 2027)
 
 | Week | Starts | Pillar | Topic | Build |
 |---|---|---|---|---|
-| 1 | Dec 7 | 1 Math | Vectors, dot products, matrix multiply, shapes | Matrix multiply from scratch in NumPy |
-| 2 | Dec 14 | 1 Math | Eigenvectors, SVD, projections | First finish the Week 1 matrix multiply build (carried over). Then compress an image with SVD |
-| 3 | Dec 21 | 1 Math | Probability: distributions, expectation, Bayes, entropy, KL, cross-entropy | Code entropy, KL and cross-entropy, and check them against PyTorch |
-| 4 | Dec 28 | 1 Math | Calculus: derivatives, chain rule, gradients, Jacobians (light holiday week) | Check one gradient by hand and by finite differences |
-| 5 | Jan 4 | 2 Learning basics | Loss, gradient descent, backprop | Build micrograd |
-| 6 | Jan 11 | 2 Learning basics | Optimizers (SGD, momentum, Adam, AdamW), learning-rate schedules, initialization | Code Adam by hand and compare it with SGD |
-| 7 | Jan 18 | 2 Learning basics | Overfitting, regularization, bias-variance, double descent, train/val split, normalization | MLP language model on names (makemore style) |
-| 8 | Jan 25 | 3 Before Transformers | CNNs and ResNets (where residual connections come from) | Small CNN on MNIST, with and without residuals |
-| 9 | Feb 1 | 3 Before Transformers | RNNs, LSTMs, seq2seq and the first attention | Character-level RNN |
-| 10 | Feb 8 | 3 Before Transformers | VAEs, GANs, diffusion basics | Tiny diffusion model on 2D points |
-| 11 | Feb 15 | 3 Transformers | Attention (Q, K, V), multi-head, LayerNorm, residual stream, MLP block, with a step-by-step visual walkthrough of everything inside a transformer | Tiny GPT from scratch |
-| 12 | Feb 22 | 17 Research craft | Q1 review quiz and write-up | Q1 write-up in `Notes/17-research-craft.md` |
+| 1 | Dec 7 (2 weeks, to Dec 20) | 1 Math | Vectors, dot products, matrix multiply, shapes | Matrix multiply from scratch in NumPy |
+| 2 | Dec 21 | 1 Math | Eigenvectors, SVD, projections | Compress an image with SVD |
+| 3 | Dec 28 | 1 Math | Probability: distributions, expectation, Bayes, entropy, KL, cross-entropy (light holiday week) | Code entropy, KL and cross-entropy, and check them against PyTorch |
+| 4 | Jan 4 | 1 Math | Calculus: derivatives, chain rule, gradients, Jacobians | Check one gradient by hand and by finite differences |
+| 5 | Jan 11 | 2 Learning basics | Loss, gradient descent, backprop | Build micrograd |
+| 6 | Jan 18 | 2 Learning basics | Optimizers (SGD, momentum, Adam, AdamW), learning-rate schedules, initialization | Code Adam by hand and compare it with SGD |
+| 7 | Jan 25 | 2 Learning basics | Overfitting, regularization, bias-variance, double descent, train/val split, normalization | MLP language model on names (makemore style) |
+| 8 | Feb 1 | 3 Before Transformers | CNNs and ResNets (where residual connections come from) | Small CNN on MNIST, with and without residuals |
+| 9 | Feb 8 | 3 Before Transformers | RNNs, LSTMs, seq2seq and the first attention | Character-level RNN |
+| 10 | Feb 15 | 3 Before Transformers | VAEs, GANs, diffusion basics | Tiny diffusion model on 2D points |
+| 11 | Feb 22 | 3 Transformers | Attention (Q, K, V), multi-head, LayerNorm, residual stream, MLP block, with a step-by-step visual walkthrough of everything inside a transformer | Tiny GPT from scratch |
+| 12 | Mar 1 | 17 Research craft | Q1 review quiz and write-up | Q1 write-up in `Notes/17-research-craft.md` |
 
 **Q1 resources:** 3Blue1Brown's Essence of Linear Algebra and Calculus series, *Mathematics for Machine Learning* (Deisenroth, Faisal, Ong), Karpathy's *Neural Networks: Zero to Hero*.
