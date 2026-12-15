@@ -2,7 +2,7 @@
 
 Every technical idea on the road from ancient matrices to GPT-3, and the Fast Lane week that teaches it. Source: the flight read "The Long Road to Attention" (Dec 2026).
 
-**Status key:** **Done** means a graded Q&A on it scored 8/10 or more. **Partial** means it was answered but scored below 8, so it needs a re-check. **Open** means not yet asked. A week isn't fully done until every idea it owns is at least Partial.
+**Status key:** **Done** means a graded Q&A on it scored 8/10 or more. **Partial** means it was answered but scored below 8, so it needs a re-check. **Open** means not yet asked. A week isn't fully done until every idea it owns is at least Partial. Review questions update these statuses too; the review schedule lives in [REVIEW.md](REVIEW.md).
 
 ## 1. Math foundations
 
@@ -112,7 +112,7 @@ Every technical idea on the road from ancient matrices to GPT-3, and the Fast La
 | 82 | Masked language modeling (BERT) | Devlin et al. 2018 | Q2 | Open |
 | 83 | Text-to-text framing (T5) | Raffel et al. 2019 | Q2 | Open |
 | 84 | Zero-shot tasks from prompting (GPT-2) | Radford et al. 2019 | Q2 | Open |
-| 85 | Scaling laws | Kaplan et al. 2020 | Q2 | Open (Q5) |
+| 85 | Scaling laws | Kaplan et al. 2020 | Q2 | Open (parked question) |
 | 86 | In-context and few-shot learning (GPT-3) | Brown et al. 2020 | Q2 | Open |
 
 **Count:** 86 ideas. Done: 2. Partial: 7. Open: 77.

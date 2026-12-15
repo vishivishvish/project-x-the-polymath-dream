@@ -2,16 +2,17 @@
 
 **Target:** MTS / AI Research Scientist level in 2 years. About 15 hours/week, on top of the Slow Spiral's 15-minute daily floor.
 
-**Every week has 4 parts:**
+**Every week has 5 parts:**
 
 - **Q&A (X.2):** about 3 sessions with Claude. One question at a time, graded, gaps logged in `Notes/`.
 - **Formal (X.1):** one real course, book or paper for the week's topic.
 - **Build (X.3):** write it from scratch and get it running. Mostly on the Mac with MLX or PyTorch. Kernel and distributed weeks use a rented cloud GPU.
+- **Spaced review:** at least 1 in 3 Q&A questions tests older ideas, not just this week's, using the box schedule in [REVIEW.md](REVIEW.md). Each Sunday check-in ends with a 3-question cumulative quiz, and every quarter ends with a full cumulative quiz.
 - **Slow Spiral:** the 15-minute daily floor, plus about 1 in 5 Q&A questions drawn from the current xlsx rows (see [tracks/README.md](../tracks/README.md)).
 
 **Research craft (Pillar 17)** runs every quarter: one short write-up of what I built and found, kept in `Notes/17-research-craft.md`.
 
-**Gate rule (how to move ahead of schedule):** a week counts as done, and the next week can start early, only when (1) the week's build runs, and (2) the week's Q&A grades average 8/10 or higher. If the average is below 8, do one re-check question on the weak spot first. Q1 can shrink to about 8 weeks this way. Later pillars with heavy builds (kernels, distributed training, RL, papers) take the time they take.
+**Gate rule (how to move ahead of schedule):** a week counts as done, and the next week can start early, only when (1) the week's build runs, and (2) the week's Q&A grades average 8/10 or higher. If the average is below 8, do one re-check question on the weak spot first. Review questions don't count toward the gate: they move ideas between boxes in REVIEW.md. Q1 can shrink to about 8 weeks this way. Later pillars with heavy builds (kernels, distributed training, RL, papers) take the time they take.
 
 ## The 17 pillars
 
