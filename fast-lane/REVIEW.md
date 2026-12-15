@@ -66,3 +66,16 @@ The first review question. It covers the four oldest and weakest ideas in one sc
   - Memory hook: **√d is the volume knob. Softmax is the vote counter that turns scores into shares of 100%.**
 - **(c) 9/10.** Exactly right, with a perfect example. Without positions, attention sees a bag of words: dot products don't care about order.
 - **(d) 0/10.** The formula: loss = −Σ (target × log prediction). With a one-hot target, every term is zero except the true word's, so loss = −log p(true word) = −ln 0.25 = ln 4 ≈ **1.39**. Memory hook: **loss = surprise = minus the log of the chance you gave the right answer.** If you gave it 1, the loss is 0. If you gave it 0.25, the loss is 1.39.
+
+### Q11 · Review: the volume knob and the vote counter (2026-12-15)
+
+Re-test of LINEAGE 72 (scaling by √d) and 16 (softmax), straight after Q5.
+
+**Question:** One word's query is compared with three keys, and d_k = 64. The raw dot products are **[16, 8, 0]**.
+
+- **(a)** What do you do to these scores before softmax, and what numbers do you get?
+- **(b)** Put your numbers from (a) through softmax. Roughly what weights come out? (Use e² ≈ 7.4, e¹ ≈ 2.7, e⁰ = 1.)
+- **(c)** Now skip step (a) and put [16, 8, 0] straight into softmax. Do the weights come out fairly spread, or does one word take almost everything? Why is that bad for learning?
+- **(d)** Does softmax make the gaps between scores bigger or smaller? And name the two things every set of softmax weights always has, whatever scores go in.
+
+**My answer:** *Pending.*
