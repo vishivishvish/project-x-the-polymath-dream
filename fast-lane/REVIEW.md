@@ -26,13 +26,14 @@ Learning something once is not enough. Memory fades fast unless you pull it back
 
 | Idea | LINEAGE # | Last asked | Last grade | Box | Next due |
 |---|---|---|---|---|---|
-| Queries, keys, values (context changes meaning) | 71 | Q1, 2026-12-06 | 4/10 | 1 | Due now |
-| Positional encodings | 69, 70 | Q2, 2026-12-06 | 6/10 | 1 | Due now |
-| Scaling by √d, and softmax's own job | 72, 16 | Q3, 2026-12-06 | 5/10 | 1 | Due now |
-| Cross-entropy with one-hot targets | 15 | Q4, 2026-12-06 | 7/10 | 1 | Due now |
+| Queries, keys, values (context changes meaning) | 71 | Q5, 2026-12-15 | 5/10 | 1 | Next session |
+| Scaling by √d, and softmax's own job | 72, 16 | Q5, 2026-12-15 | 4/10 | 1 | Next session |
+| Cross-entropy with one-hot targets | 15 | Q5, 2026-12-15 | 0/10 | 1 | Next session |
+| Rotary position embeddings (RoPE) | 70 | Q2, 2026-12-06 | 6/10 | 1 | Due now |
+| Matrix multiply: order and shapes | 2, 3 | Q8, 2026-12-08 | 7/10 | 1 | Due now |
 | Dot product: what its sign and size mean | 4 | Q6, 2026-12-07 | 8/10 | 2 | 2026-12-14 (due now) |
 | Cosine similarity vs dot product | 5 | Q7, 2026-12-08 | 8/10 | 2 | 2026-12-15 (due now) |
-| Matrix multiply: order and shapes | 2, 3 | Q8, 2026-12-08 | 7/10 | 1 | Due now |
+| Why positions are needed (sinusoidal encodings) | 69 | Q5, 2026-12-15 | 9/10 | 2 | 2026-12-22 |
 
 ## Review log
 
@@ -47,4 +48,21 @@ The first review question. It covers the four oldest and weakest ideas in one sc
 - **(c)** If we deleted the positional encodings, what could the model no longer tell apart? Give one example.
 - **(d)** At the end, the model gives the true next word a probability of 0.25. Write the loss using the one-hot target, and say roughly what number it is. (Natural log: ln 4 ≈ 1.39.)
 
-**My answer:** *Pending.*
+**My answer:**
+
+- (a) A dot product is computed between the query and each key. "Bank" has a different vector here because it's surrounded by different words here than in the other sentence.
+- (b) Raw dot products will simply be influenced by the magnitudes of the component scalars. Softmax's job is to make sure the differences among the dot products are dampened, as a ratio of the exponential of each one to the sum of exponentials.
+- (c) We lose the ability to tell apart "The dog chased the cat" and "The cat chased the dog."
+- (d) Don't remember the formula.
+
+**Grade: 4.5/10 overall** ((a) 5, (b) 4, (c) 9, (d) 0). Strong on why positions matter. The other three ideas faded since Q1 to Q4, which is exactly what spaced review is for. They all go back to Box 1.
+
+**Feedback:**
+
+- **(a) 5/10.** The dot product of query and keys is right. The answer stops halfway. The full chain: the dot products become scores, softmax turns them into weights that add up to 1, and "bank" takes a **weighted blend of the other words' values**. "River" gets a big weight, so the blend pulls "bank" toward the land meaning. With "money", the blend pulls it the other way. Memory hook: **the query asks, the keys answer, softmax decides how much, the values get blended.**
+- **(b) 4/10.** The softmax formula is right (e to each score, divided by the sum of all of them). But two parts were missed, the same ones as in Q3.
+  - **What goes wrong without √d:** scores around ±8 go into e^score, and e^8 is about 3,000 while e^(−8) is about 0.0003. One word grabs almost 100% of the weight. Softmax saturates, its gradients go nearly flat, and learning stalls.
+  - **Softmax's own job is not to dampen.** Exponentials actually make gaps bigger. Its job is to turn any scores into positive weights that add up to 1. The dampening is √d's job, done before softmax.
+  - Memory hook: **√d is the volume knob. Softmax is the vote counter that turns scores into shares of 100%.**
+- **(c) 9/10.** Exactly right, with a perfect example. Without positions, attention sees a bag of words: dot products don't care about order.
+- **(d) 0/10.** The formula: loss = −Σ (target × log prediction). With a one-hot target, every term is zero except the true word's, so loss = −log p(true word) = −ln 0.25 = ln 4 ≈ **1.39**. Memory hook: **loss = surprise = minus the log of the chance you gave the right answer.** If you gave it 1, the loss is 0. If you gave it 0.25, the loss is 1.39.

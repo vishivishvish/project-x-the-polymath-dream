@@ -22,8 +22,8 @@ Every technical idea on the road from ancient matrices to GPT-3, and the Fast La
 | 12 | Information as surprise (−log p), entropy | Shannon 1948 | Q1 W3 | Open |
 | 13 | Entropy of English; prediction is compression | Shannon 1951 | Q1 W3 | Open |
 | 14 | KL divergence | Kullback and Leibler 1951 | Q1 W3 | Open |
-| 15 | Cross-entropy loss with one-hot targets | | Q1 W3 | Partial (Q4, 7/10) |
-| 16 | Softmax and temperature | Boltzmann 1870s; Gibbs 1902; named by Bridle 1990 | Q1 W3 | Open |
+| 15 | Cross-entropy loss with one-hot targets | | Q1 W3 | Partial (Q5, 0/10) |
+| 16 | Softmax and temperature | Boltzmann 1870s; Gibbs 1902; named by Bridle 1990 | Q1 W3 | Partial (Q5, 4/10) |
 | 17 | Least squares | Legendre 1805; Gauss 1809 | Q1 W4 | Open |
 | 18 | Chain rule, gradients, Jacobians | Leibniz, late 1600s | Q1 W4 | Open |
 
@@ -91,10 +91,10 @@ Every technical idea on the road from ancient matrices to GPT-3, and the Fast La
 |---|---|---|---|---|
 | 67 | Tokenization (subword, BPE) | Sennrich, Haddow, Birch 2016 | Q1 W13 | Open |
 | 68 | Embeddings and weight tying | Press and Wolf 2017; Vaswani et al. 2017 | Q1 W13 | Open |
-| 69 | Sinusoidal positional encodings | Vaswani et al. 2017 | Q1 W13 | Partial (Q2, 6/10) |
+| 69 | Sinusoidal positional encodings | Vaswani et al. 2017 | Q1 W13 | Done (Q5, 9/10) |
 | 70 | Rotary position embeddings (RoPE) | Su et al. 2021 | Q1 W13 | Partial (Q2, 6/10) |
-| 71 | Queries, keys and values | Vaswani et al. 2017 | Q1 W13 | Partial (Q1, 4/10) |
-| 72 | Scaling by √d | Vaswani et al. 2017 | Q1 W13 | Partial (Q3, 5/10) |
+| 71 | Queries, keys and values | Vaswani et al. 2017 | Q1 W13 | Partial (Q5, 5/10) |
+| 72 | Scaling by √d | Vaswani et al. 2017 | Q1 W13 | Partial (Q5, 4/10) |
 | 73 | Causal mask | | Q1 W13 | Open |
 | 74 | Multi-head attention | Vaswani et al. 2017 | Q1 W13 | Open |
 | 75 | Feed-forward (MLP) block | | Q1 W13 | Open |
@@ -115,4 +115,4 @@ Every technical idea on the road from ancient matrices to GPT-3, and the Fast La
 | 85 | Scaling laws | Kaplan et al. 2020 | Q2 | Open (parked question) |
 | 86 | In-context and few-shot learning (GPT-3) | Brown et al. 2020 | Q2 | Open |
 
-**Count:** 86 ideas. Done: 2. Partial: 7. Open: 77.
+**Count:** 86 ideas. Done: 3. Partial: 7. Open: 76.
