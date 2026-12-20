@@ -10,4 +10,4 @@ Both halves share one curriculum, one repo, and one running log of ideas.
 - **Fast Lane:** [`fast-lane/`](fast-lane/README.md)
 - **Slow Spiral:** [`tracks/`](tracks/README.md)
 
-<!-- readme-grammar-pass: 2026-12-13 -->
+<!-- readme-grammar-pass: 2026-12-20 -->
