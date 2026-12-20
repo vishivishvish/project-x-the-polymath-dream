@@ -26,9 +26,9 @@ Learning something once is not enough. Memory fades fast unless you pull it back
 
 | Idea | LINEAGE # | Last asked | Last grade | Box | Next due |
 |---|---|---|---|---|---|
-| Queries, keys, values (context changes meaning) | 71 | Q5, 2026-12-15 | 5/10 | 1 | Next session |
-| Scaling by √d, and softmax's own job | 72, 16 | Q5, 2026-12-15 | 4/10 | 1 | Next session |
-| Cross-entropy with one-hot targets | 15 | Q5, 2026-12-15 | 0/10 | 1 | Next session |
+| Queries, keys, values (context changes meaning) | 71 | Q5, 2026-12-15 | 5/10 | 1 | Due now |
+| Scaling by √d, and softmax's own job | 72, 16 | Q5, 2026-12-15 | 4/10 | 1 | Due now |
+| Cross-entropy with one-hot targets | 15 | Q5, 2026-12-15 | 0/10 | 1 | Due now |
 | Rotary position embeddings (RoPE) | 70 | Q2, 2026-12-06 | 6/10 | 1 | Due now |
 | Matrix multiply: order and shapes | 2, 3 | Q8, 2026-12-08 | 7/10 | 1 | Due now |
 | Dot product: what its sign and size mean | 4 | Q6, 2026-12-07 | 8/10 | 2 | 2026-12-14 (due now) |
@@ -77,5 +77,41 @@ Re-test of LINEAGE 72 (scaling by √d) and 16 (softmax), straight after Q5.
 - **(b)** Put your numbers from (a) through softmax. Roughly what weights come out? (Use e² ≈ 7.4, e¹ ≈ 2.7, e⁰ = 1.)
 - **(c)** Now skip step (a) and put [16, 8, 0] straight into softmax. Do the weights come out fairly spread, or does one word take almost everything? Why is that bad for learning?
 - **(d)** Does softmax make the gaps between scores bigger or smaller? And name the two things every set of softmax weights always has, whatever scores go in.
+
+**My answer:** *Pending.*
+
+### Q12 · Review: clock hands and dot products (2026-12-20)
+
+Sunday quiz. Tests LINEAGE 70 (RoPE, Week 13) and 4 (dot product, Week 1) together.
+
+**Question:** With RoPE, each word's query or key is a clock hand, and each position turns it 10° more. "dog" is at position 1 and "bites" is at position 2.
+
+- **(a)** What is the angle between the hands of "bites" and "dog" that comes from position alone?
+- **(b)** Now the same two words sit at positions 101 and 102. What happens to that angle, and so to their dot product?
+- **(c)** In one sentence: why is this better than adding a fixed "slot number" vector to each word?
+
+**My answer:** *Pending.*
+
+### Q13 · Review: order, shapes, and who asks whom (2026-12-20)
+
+Sunday quiz. Tests LINEAGE 2 and 3 (matrix multiply, Week 1) and 71 (queries, keys and values, Week 13) together.
+
+**Question:** X holds 5 tokens, each with 64 numbers (5 × 64). W_Q is 64 × 64.
+
+- **(a)** Which works, X·W_Q or W_Q·X? What shape is the result Q?
+- **(b)** R turns an arrow 90° to the left. S doubles its sideways part. Start with [1, 0]. Do "R then S" and "S then R" end in the same place?
+- **(c)** In one line each: what does a query do, what does a key do, and what does a value do?
+
+**My answer:** *Pending.*
+
+### Q14 · Review: the loss is the surprise (2026-12-20)
+
+Sunday quiz. Tests LINEAGE 15 (cross-entropy with one-hot targets, Week 3).
+
+**Question:** Two models guess the next word. Model A gives the true word a probability of 0.5. Model B gives it 0.01.
+
+- **(a)** Write the loss with a one-hot target.
+- **(b)** Roughly what is the loss for each model? (Use ln 2 ≈ 0.69 and ln 100 ≈ 4.6.)
+- **(c)** What is the loss if a model gives the true word a probability of 1?
 
 **My answer:** *Pending.*

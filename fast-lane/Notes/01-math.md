@@ -192,6 +192,13 @@ cos θ = (a · b) / (|a| × |b|)
 - The SVD was first published by Beltrami in 1873. Jordan found it on his own a year later, in 1874 ([Stewart 1993, SIAM Review](https://jontalle.web.engr.illinois.edu/uploads/493/Stewart-SVD-History.93.pdf)).
 - Eckart and Young (1936) rediscovered the "keep the biggest stretches" result. It is often called the Eckart-Young theorem, but Schmidt proved it first, in 1907 ([Stewart 1993, SIAM Review](https://jontalle.web.engr.illinois.edu/uploads/493/Stewart-SVD-History.93.pdf)).
 
+**More history (added 2026-12-20):**
+
+- Around 1660, de Witt turned the axes to bring a conic's equation to a simple form. That is diagonalising a symmetric matrix, though he never thought of it that way ([MacTutor, St Andrews](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants.html)).
+- In 1826, Cauchy, working on quadratic forms, found the eigenvalues and proved that every real symmetric matrix can be diagonalised ([MacTutor, St Andrews](https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants.html)).
+
+**Check-in (2026-12-20):** Week 1 ended with Q9, Q10, the reading and the matrix multiply build still open. They carry into Week 2. Plan: answer Q10 first (it is also the gate re-check), then Q9, and do the matrix multiply build in the same NumPy session as the SVD build.
+
 **Resources:** 3Blue1Brown's *Essence of Linear Algebra* chapters 3 and 4 (matrices as actions, the Week 1 weak spot) and chapter 14 (eigenvectors). *Mathematics for Machine Learning* chapter 4 (matrix decompositions).
 
 ---

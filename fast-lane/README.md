@@ -6,7 +6,7 @@
 
 ## Progress bar
 
-Started: 2026-12-06. Questions answered: 8. Current week: Q1 Week 1, extended to Dec 20 (the plan moved one week later on 2026-12-14). Left in Week 1: Q9, the Q10 gate re-check, the reading and the build. Week 2 starts Dec 21.
+Started: 2026-12-06. Questions answered: 8. Current week: Q1 Week 2 (Dec 21 to Dec 27): eigenvectors, SVD, projections. Carried over from Week 1: Q9, the Q10 gate re-check, the reading and the matrix multiply build. Waiting for answers: Q9 to Q14.
 
 `[█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░]` **2.29%** toward Anthropic MTS interview readiness
 

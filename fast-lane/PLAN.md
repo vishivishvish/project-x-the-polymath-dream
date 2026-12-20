@@ -59,6 +59,8 @@ Later quarters get a week-by-week plan when they start, shaped by the grades so 
 
 **Timeline change (2026-12-15):** Q1 grew from 12 to 14 weeks, to cover the full Deep Learning lineage (energy-based models and word vectors got their own weeks). Q1 now ends Mar 21, 2027. With both changes, each quarter after Q1 starts and ends 3 weeks later than the dates above show, and the finish line moves to late Dec 2028. The gate rule can win this time back.
 
+**Carry-over (2026-12-20):** Week 1's matrix multiply build, its reading and Q9 did not happen by Dec 20. They move into Week 2 instead of moving the plan again. Week 3 is a light holiday week, so it has room to catch up.
+
 ## Papers track
 
 | Paper | What | When |
