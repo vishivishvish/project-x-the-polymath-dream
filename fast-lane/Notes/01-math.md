@@ -179,6 +179,8 @@ cos θ = (a · b) / (|a| × |b|)
 
 **Update (2026-12-14):** the plan moved one week later. Week 1 now runs Dec 7 to Dec 20, and Week 2 starts Dec 21. Q10 below stays as the Week 1 gate re-check and the Week 2 opener.
 
+**Update (2026-12-28):** the plan was reset. Week 1 restarts on Mon, Jan 4, 2027, to finish Q9, the Q10 gate re-check, the reading and the build. Week 2 starts Jan 11.
+
 **ELI5 notes:**
 
 - **A matrix is an action** that moves arrows. Most arrows get turned to point a new way.
