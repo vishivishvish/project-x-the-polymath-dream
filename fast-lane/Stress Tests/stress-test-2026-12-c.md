@@ -18,3 +18,5 @@
 
 - **Work lane (Great Learning):** these are strong fits for applied AI engineering and FDE-style programs, where learners build production agents for companies.
 - **Fast Lane, indirectly:** a rented Azure GPU is fine for the kernel and distributed-training builds in Q3, if that's the easiest cloud to get.
+
+**Update (2026-12-29):** Vish overruled the keep-out. The Azure and AWS AI stacks, n8n and KNIME are now in the Tools Track ([TOOLS.md](../TOOLS.md), rows 23 to 26).

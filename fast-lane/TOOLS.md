@@ -30,5 +30,9 @@ Concepts teach you how things work. Tools teach you the constraints: what fits i
 | 20 | Inspect and lm-evaluation-harness | Frameworks for running evals | Q6 | An eval script with error bars by hand | Open |
 | 21 | ElevenLabs | Voice generation and voice agents (multimodal breadth) | Q6 | Reading one speech model paper | Open |
 | 22 | Claude Code | Coding agent used across every build | All year | None | Used |
+| 23 | KNIME | Drag-and-drop workflows for data prep and classical ML | Q2 | The same pipeline in pandas and scikit-learn | Open |
+| 24 | AWS AI stack (Bedrock, SageMaker, AgentCore) | Calling, fine-tuning, serving and hosting models and agents on AWS | Q3 | Serve the tiny GPT from your own FastAPI server | Open |
+| 25 | Azure AI stack (Azure OpenAI, AI Foundry, Azure ML) | The same jobs on Microsoft's cloud | Q3 | The same tiny GPT server, then compare it with Azure's | Open |
+| 26 | n8n | Visual workflow builder for agents, tool calls and app automations | Q5 | A tiny agent loop with tool calls in plain Python | Open |
 
-**Kept out on purpose:** n8n, the Azure AI stack and other app-workflow tools. They build apps on top of models; the Fast Lane is about understanding and training the models themselves (see [stress test C](Stress%20Tests/stress-test-2026-12-c.md)).
+**Cloud and workflow tools are in on purpose (2026-12-29):** n8n, KNIME, AWS and Azure were first kept out (see [stress test C](Stress%20Tests/stress-test-2026-12-c.md)). Vish reversed that: real AI work runs on these tools, so their limits are worth learning too. The rule still holds: build the idea by hand first.
