@@ -40,6 +40,8 @@ Why these 17: see the [Dec 2026 stress test](Stress%20Tests/stress-test-2026-12.
 
 **Deep Learning lineage:** every idea from ancient matrices to GPT-3 (86 in all) is mapped to the week that teaches it in [LINEAGE.md](LINEAGE.md). An idea is ticked off only after a graded Q&A on it.
 
+**Tools track:** each quarter also learns its industry tools, by hand first and then with the real tool, as mapped in [TOOLS.md](TOOLS.md) (for example QLoRA with Unsloth in Q4, vLLM in Q3).
+
 ## 8 quarters
 
 | Quarter | Dates | Pillars | Main build |
