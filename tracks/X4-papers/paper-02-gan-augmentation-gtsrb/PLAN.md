@@ -220,3 +220,36 @@ Report negative or null results as they come out.
 6. Compute: stay on the CPU box, or use a GPU service?
 7. Target category (cs.CV or cs.LG), licence choice, and endorsement route (does he have an institutional email or prior arXiv papers, or a possible endorser?).
 8. Whether to release the code publicly, and where.
+
+## 14. Scope update, 31 Dec 2026 (decided by Vishnu)
+
+### 14.1 Stay close to the original goal: augmentation for autonomous vehicles
+The thesis goal (as stated on Vishnu's website) was *image dataset augmentation for autonomous vehicles using GANs*. Keep that framing and title (title option 3, "... : A Reproduction and Extension"), and make the AV relevance explicit:
+- **Rare-sign regime (core).** Rare/long-tail signs are an AV safety problem. The low-data and rare-class experiments (section 7) are the main AV-motivated evaluation.
+- **Hard-conditions robustness test (core, cheap).** Evaluate every classifier on corrupted copies of the GTSRB test set: low light/darkening, motion blur, fog/haze, noise, JPEG compression, partial occlusion, at several severities. Report whether each augmentation method improves robustness, not just clean accuracy. Implement corruptions in code (document the exact functions/parameters); optionally also generate corruption-style training augmentation as a control.
+- **Detection in full road scenes (optional; future work if compute-bound).** Use GTSDB (German Traffic Sign Detection Benchmark, full scenes) and paste generated signs into scenes to train a small detector. Several extra days, realistically needs a GPU. Default: mention as future work / follow-up paper.
+
+### 14.2 2027-level extensions: three generation families
+The paper compares three ways of generating synthetic training signs, plus the classic-augmentation control:
+
+1. **GANs (the 2019 thesis, reproduced).** Original colour-group DCGANs, plus a class-conditional GAN to fix the labelling problem (section 6).
+2. **Diffusion models (now in scope, no longer optional).**
+   - CPU-feasible: a small class-conditional DDPM at 32x32 trained on GTSRB (few-step sampling, e.g. DDIM).
+   - GPU-tier (if a GPU is available): fine-tune a pretrained text-to-image model (e.g. LoRA on Stable Diffusion) per class, and/or image-to-image/ControlNet-style generation conditioned on the official sign templates, for scene-realistic signs.
+   - Measure FID and label fidelity like the GANs.
+3. **Procedural generation written by coding LLMs (new).**
+   - Use a coding LLM (e.g. Claude) to write a renderer that procedurally generates labelled signs from the 43 GTSRB class templates already in the dataset (`Meta/0.png` to `Meta/42.png`): perspective/rotation, scale, lighting and colour shifts, blur, weather overlays, occlusion, backgrounds sampled from real GTSRB crops (domain randomisation).
+   - Labels are free and exact (the template class), which directly addresses the GAN labelling problem.
+   - Record the prompts and the LLM-written code in the repo; report how much human editing was needed. This doubles as a small study of "LLM-as-data-engineer" for synthetic data, which fits Project X themes.
+   - Optional: let the LLM iterate on the renderer using classifier feedback (e.g. per-class error rates) as a closed loop, reported separately.
+
+### 14.3 Updated experiment matrix
+Conditions: (1) no aug, (2) classic aug, (3) 2019 colour-group DCGAN, (4) class-conditional GAN, (5) class-conditional diffusion, (6) LLM-written procedural renderer, (7) best generative + classic, (8) optional mixture of generators.
+Regimes: full data; low-data/rare-class. Synthetic ratio sweep (+25/50/100% per class). 3 seeds.
+Evaluation: clean test accuracy (overall, macro, rare-class), hard-conditions robustness (14.1), FID/KID per generator, label fidelity via an independent classifier, and generation cost (CPU/GPU time per 1k images).
+
+### 14.4 Plan and paper changes
+- Title stays close to the thesis; suggested: *Image Dataset Augmentation for Autonomous Vehicles: Revisiting GANs, Diffusion Models and LLM-Written Procedural Generators for Traffic Sign Recognition*.
+- New paper sections: robustness evaluation; procedural generation with coding LLMs; generator comparison and cost.
+- Extra steps (add to section 12): diffusion model training (1-2 days CPU, faster on GPU); LLM-written renderer (0.5-1 day); robustness suite (0.5 day); extra experiment runs (+1-2 days compute). Total now roughly 10-14 days on CPU; a GPU shortens it a lot.
+- Citations to add, each verified before use: DDPM (Ho et al. 2020), DDIM, latent diffusion/Stable Diffusion, LoRA, ControlNet, domain randomisation (Tobin et al. 2017), common-corruption robustness benchmarks (Hendrycks & Dietterich 2019), GTSDB (Houben et al. 2013), plus recent work on LLM-generated procedural/synthetic data.

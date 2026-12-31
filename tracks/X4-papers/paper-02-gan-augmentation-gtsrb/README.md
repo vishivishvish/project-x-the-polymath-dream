@@ -31,7 +31,7 @@
 | Framing | Proposed default: *reproduction and extension* of the 2019 thesis, reporting honestly whether GAN augmentation helps (null results are fine). |
 | Experiment set | Proposed: no-aug, classic aug, original red/blue DCGAN, class-conditional GAN, classic+generative; full data and low-data/rare-class regimes; 3 seeds; overall/macro/rare-class accuracy + FID. |
 | Affiliation (Great Learning vs Independent Researcher) | **Open** |
-| Include optional diffusion comparison | **Open** |
+| Scope (31 Dec 2026) | Stay close to original AV goal: rare-sign regime + hard-conditions robustness test; detection on GTSDB optional/future work. 2027 extensions **in scope**: diffusion models and procedural generation written by coding LLMs. See PLAN.md section 14. |
 | Release code publicly on GitHub | **Open** |
 | Whether to name Heriot-Watt / supervisor (e.g. acknowledgements) | **Open** |
 | Compute | Grok Bot box is CPU-only (8 cores, 15 GB RAM, no GPU): ~0.38 s/DCGAN step (~36 min for 65 epochs on blue set), ~7.5 min per classifier run. Full matrix ~1-2 days CPU. A GPU (Colab/Kaggle/local) would be much faster. |
@@ -42,7 +42,8 @@
 2. Rebuild red/blue GAN training sets from GTSRB with CLAHE; build a low-data/rare-class split.
 3. Retrain red/blue DCGANs; compare with 2019 screenshots; compute FID.
 4. Classifier baselines (no-aug, classic aug), 3 seeds.
-5. Build the GAN-to-classifier augmentation link (class-conditional GAN; optional diffusion).
+5. Build the GAN-to-classifier augmentation link (class-conditional GAN), plus the diffusion model and the LLM-written procedural renderer (PLAN.md section 14).
+5b. Build the hard-conditions robustness test set (blur, fog, low light, noise, occlusion).
 6. Full experiment matrix; tables and figures. Never fabricate numbers.
 7. Write the paper in LaTeX (outline and verified related work in PLAN.md sections 9-10).
 8. Vishnu reviews, picks licence, and submits himself.
