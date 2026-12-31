@@ -8,4 +8,6 @@ Distillation of X.1-X.3 work into papers. Fires periodically, when a cluster of 
 
 ## In progress
 
-Paper #2 and later papers are tracked in the [Papers track](../../fast-lane/PLAN.md#papers-track) of the Fast Lane plan. Candidate angles accumulate in the [Seedling Log](../seeds.md) and get promoted during X.6 reviews.
+- **Paper #2:** recreation of Vishnu's Heriot-Watt MSc thesis on GAN-based image dataset augmentation for traffic-sign recognition (GTSRB), as a reproduction and extension. Plan, background and status: [paper-02-gan-augmentation-gtsrb/](paper-02-gan-augmentation-gtsrb/).
+
+Later papers are tracked in the [Papers track](../../fast-lane/PLAN.md#papers-track) of the Fast Lane plan. Candidate angles accumulate in the [Seedling Log](../seeds.md) and get promoted during X.6 reviews.
